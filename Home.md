@@ -1,1 +1,1 @@
-[Atomer](Atomer)
+[Atomer - Analysis of Atomicity of Sequences of Function Calls](Atomer)

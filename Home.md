@@ -1,1 +1,1 @@
-[Atomer: Analysis of Atomicity of Sequences of Function Calls](Atomer:&#32;Analysis&#32;of&#32;Atomicity&#32;of&#32;Sequences&#32;of&#32;Function&#32;Calls)
+[Atomer: Analysis of Atomicity of Sequences of Function Calls](Atomer:-Analysis-of-Atomicity-of-Sequences-of-Function-Calls)

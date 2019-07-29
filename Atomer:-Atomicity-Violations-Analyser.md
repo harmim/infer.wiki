@@ -21,7 +21,7 @@ git clone git@github.com:harmim/infer.git
 
 cd infer
 
-# checkout atomer branch
+# checkout Atomer branch
 git checkout atomicity
 
 # build Facebook Infer

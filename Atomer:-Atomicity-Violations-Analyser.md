@@ -5,12 +5,12 @@ _The whole installation process may be time-consuming._
 
 At first, it is required to install Facebook Infer's dependencies and then to compile Facebook
 Infer. Here are the prerequisites to be able to compile Facebook Infer on Linux:
-* opam >= 2.0.0
-* python 2.7
-* pkg-config
-* gcc >= 5.X or clang >= 3.4
-* autoconf >= 2.63
-* automake >= 1.11.1
+* `opam` >= 2.0.0
+* `python` 2.7
+* `pkg-config`
+* `gcc` >= 5.X or `clang` >= 3.4
+* `autoconf` >= 2.63
+* `automake` >= 1.11.1
 
 Installation of Facebook Infer can be done using the following commands:
 ```bash

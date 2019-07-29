@@ -64,6 +64,18 @@ infer run --atomicity-violations -- gcc -c sourc_file.c
 
 #### Example Output
 ```
+$ infer run --atomic-sequences-only -- gcc -c alsa-utils-1.1.0_alsaloop_alsaloop.c
+Capturing in make/cc mode...
+Found 1 source file to analyze in /.../infer-out
+Detection of atomic sequences produced an output into file '/.../infer-atomicity-out/atomic-sequences'.
+
+
+  No issues found
+
+$ infer run --atomicity-violations-only -- gcc -c alsa-utils-1.1.0_alsaloop_alsaloop.c
+Capturing in make/cc mode...
+Found 1 source file to analyze in /.../infer-out
+
 Found 1 issue
 
 alsa-utils-1.1.0_alsaloop_alsaloop.c:6746: error: ATOMICITY_VIOLATION

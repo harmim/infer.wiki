@@ -1,11 +1,18 @@
 # About
-**Atomer** is a plugin of [Facebook Infer](https://fbinfer.com) for analysing atomicity of sequences of function calls.
+Atomer is a static analyser that detects atomicity violations. It is implemented as a module of [Facebook Infer](https://fbinfer.com) (an open-source static analysis framework). Atomer works on the level of sequences of function calls. It is based on the assumption that sequences executed atomically once should probably be executed always atomically. The implementation particularly targets C/C++ programs that use PThread locks. It adapts the technique of contracts for concurrency.
 
+The analysis is divided into two parts (phases of the analysis):
+1. Detection of (likely) atomic sequences.
+2. Detection of atomicity violations (violations of the atomic sequences.
+
+These phases of the analysis and its workflow are illustrated in figure below.
 <p align="center">
 <img src="https://github.com/harmim/vut-ibt/blob/master/text/figures/analyser_proposal.png" alt="Atomer Architecture" width="450">
 </p>
 
-The implementation of **Atomer** can be found in a [GitHub repository](https://github.com/harmim/infer/tree/atomicity), which is a fork of the official repository of Facebook Infer, in a branch `atomicity`.
+The implementation of Atomer can be found in a [GitHub repository](https://github.com/harmim/infer/tree/atomicity), which is a fork of the official repository of Facebook Infer, in a branch `atomicity`.
+
+More details about Atomer can be found in [Related Papers](https://github.com/harmim/infer/wiki/Atomer:-Atomicity-Violations-Analyser#related-papers).
 
 # Installation
 _The whole installation process may be time-consuming._
@@ -54,7 +61,7 @@ infer run -- make <target>
 Many other build systems may be used, see https://fbinfer.com/docs/analyzing-apps-or-projects.html.
 
 ## Running Atomer
-**Atomer** is deactivated by default. The analysis have to be executed twice (it has two phases). Each phase runs with a different command line option. The first phase derives sequences of functions that should be executed
+Atomer is deactivated by default. The analysis have to be executed twice (it has two phases). Each phase runs with a different command line option. The first phase derives sequences of functions that should be executed
 atomically into the file `infer-atomicity-out/atomic-sequences`. The second phase then detects atomicity violations according to this file. So, the analysis can be triggered using the following commands:
 ```bash
 infer run --atomic-sequences-only -- gcc -c sourc_file.c
@@ -67,7 +74,7 @@ infer run --atomicity-violations -- gcc -c sourc_file.c
 ```
 
 ### Output
-**Atomer** prints all detected atomicity violations to the standard output and to the file `infer-out/bugs.txt`.
+Atomer prints all detected atomicity violations to the standard output and to the file `infer-out/bugs.txt`.
 
 #### Example Output
 ```
@@ -109,4 +116,4 @@ If you have any questions, do not hesitate to contact the tool/method authors:
 3. Dias, R. J.; Ferreira, C.; Fiedor, J.; Lourenço, J. M.; Smrčka, A.; Sousa, D. G.; Vojnar, T.: [Verifying Concurrent Programs Using Contracts](https://ieeexplore.ieee.org/document/7927975). In _2017 IEEE International Conference on Software Testing, Verification and Validation_. ICST'17. Tokyo, Japan: IEEE. March 2017. ISBN 9781509060313. pp. 196–206. doi: 10.1109/ICST.2017.25.
 
 # License
-**Atomer** is [MIT-licensed](https://github.com/harmim/infer/blob/master/LICENSE).
+Atomer is [MIT-licensed](https://github.com/harmim/infer/blob/master/LICENSE).

@@ -31,6 +31,10 @@ git checkout atomicity
 sudo make install
 ```
 
+The official installation manual can be found in https://github.com/harmim/infer/blob/master/INSTALL.md.
+
+Facebook Infer now should be installed and executable by the command `infer`. It is installed in `infer/infer/bin`.
+
 # Usage
 
 # Contact

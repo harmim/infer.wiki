@@ -1,4 +1,11 @@
 # About
+**Atomer** is a plugin of [Facebook Infer](https://fbinfer.com) for analysing atomicity of sequences of function calls.
+
+<p align="center">
+<img src="https://github.com/harmim/vut-ibt/blob/master/text/figures/analyser_proposal.png" alt="Atomer Architecture" width="450">
+</p>
+
+The implementation of **Atomer** can be found in a [GitHub repository](https://github.com/harmim/infer/tree/atomicity), which is a fork of the official repository of Facebook Infer, in a branch `atomicity`.
 
 # Installation
 _The whole installation process may be time-consuming._

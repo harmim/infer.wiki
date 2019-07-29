@@ -5,7 +5,7 @@ The analysis is divided into two parts (phases of the analysis):
 1. Detection of sequences of function calls that are likely to execute atomically (atomic sequences).
 2. Detection of cases where the atomicity is broken (violations of the atomic sequences).
 
-These phases of the analysis and its workflow are illustrated in figure below.
+These phases of the analysis and its workflow are illustrated in below:
 <p align="center">
 <img src="https://github.com/harmim/vut-ibt/blob/master/text/figures/analyser_proposal.png" alt="Atomer Architecture" width="450">
 </p>

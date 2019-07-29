@@ -10,6 +10,28 @@ These phases of the analysis and its workflow are illustrated in figure below.
 <img src="https://github.com/harmim/vut-ibt/blob/master/text/figures/analyser_proposal.png" alt="Atomer Architecture" width="450">
 </p>
 
+## Example
+In the first phase of the analysis, functions `index_of` and `set` are stored as an atomic sequence because
+they appear in an atomic block in the function `f`.
+```c
+void f(int *array)
+{
+    pthread_mutex_lock(&lock);
+    int i = index_of(array, 42);
+    if (i >= 0) set(array, i, 3);
+    pthread_mutex_unlock(&lock);
+}
+```
+
+In the second phase, it is reported atomicity violation because the atomic sequence `index_of, set` is not called atomically in the function `g`.
+```c
+void g(int *array)
+{
+    int i = index_of(array, 66);
+    if (i >= 0) set(array, i, 5);
+}
+```
+
 The implementation of Atomer can be found in a [GitHub repository](https://github.com/harmim/infer/tree/atomicity), which is a fork of the official repository of Facebook Infer, in a branch `atomicity`.
 
 More details about Atomer can be found in [Related Papers](https://github.com/harmim/infer/wiki/Atomer:-Atomicity-Violations-Analyser#related-papers).

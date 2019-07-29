@@ -2,8 +2,8 @@
 Atomer is a static analyser that detects atomicity violations. It is implemented as a module of [Facebook Infer](https://fbinfer.com) (an open-source static analysis framework). Atomer works on the level of sequences of function calls. It is based on the assumption that sequences executed atomically once should probably be executed always atomically. The implementation particularly targets C/C++ programs that use PThread locks. It adapts the technique of contracts for concurrency.
 
 The analysis is divided into two parts (phases of the analysis):
-1. Detection of (likely) atomic sequences.
-2. Detection of atomicity violations (violations of the atomic sequences.
+1. Detection of sequences of function calls that are likely to execute atomically (atomic sequences).
+2. Detection of cases where the atomicity is broken (violations of the atomic sequences).
 
 These phases of the analysis and its workflow are illustrated in figure below.
 <p align="center">

@@ -36,6 +36,28 @@ The official installation manual can be found in https://github.com/harmim/infer
 Facebook Infer now should be installed and executable by the command `infer`. It is installed in `infer/bin`.
 
 # Usage
+In general, to analyse a C/C++ program with Facebook Infer, it can be done using the following command (for a single file):
+```bash
+infer run -- gcc -c sourc_file.c
+```
+Another option is to analyse the entire project with `Makefile` using the following:
+```bash
+infer run -- make <target>
+```
+Many other build systems may be used, see https://fbinfer.com/docs/analyzing-apps-or-projects.html.
+
+## Running Atomer
+**Atomer** is deactivated by default. The analysis have to be executed twice (it has two phases). Each phase runs with a different command line option. The first phase derives sequences of functions that should be executed
+atomically into the file `infer-atomicity-out/atomic-sequences`. The second phase then detects atomicity violations according to this file. So, the analysis can be triggered using the following commands:
+```bash
+infer run --atomic-sequences-only -- gcc -c sourc_file.c
+infer run --atomicity-violations-only -- gcc -c sourc_file.c
+```
+Or it can be triggered along with other analyses that Facebook Infer provides:
+```bash
+infer run --atomic-sequences -- gcc -c sourc_file.c
+infer run --atomicity-violations -- gcc -c sourc_file.c
+```
 
 # Contact
 If you have any questions, do not hesitate to contact the tool/method authors:
@@ -48,4 +70,4 @@ If you have any questions, do not hesitate to contact the tool/method authors:
 3. Dias, R. J.; Ferreira, C.; Fiedor, J.; Lourenço, J. M.; Smrčka, A.; Sousa, D. G.; Vojnar, T.: [Verifying Concurrent Programs Using Contracts](https://ieeexplore.ieee.org/document/7927975). In _2017 IEEE International Conference on Software Testing, Verification and Validation_. ICST'17. Tokyo, Japan: IEEE. March 2017. ISBN 9781509060313. pp. 196–206. doi: 10.1109/ICST.2017.25.
 
 # License
-Atomer is [MIT-licensed](https://github.com/harmim/infer/blob/master/LICENSE).
+**Atomer** is [MIT-licensed](https://github.com/harmim/infer/blob/master/LICENSE).

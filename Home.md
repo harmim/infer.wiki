@@ -1,1 +1,1 @@
-[Atomer: Analysis of Atomicity of Sequences of Function Calls](https://github.com/harmim/infer/wiki/Atomer:-Analysis-of-Atomicity-of-Sequences-of-Function-Calls)
+[Atomer: Atomicity Violations Analyser](https://github.com/harmim/infer/wiki/Atomer:-Atomicity-Violations-Analyser)

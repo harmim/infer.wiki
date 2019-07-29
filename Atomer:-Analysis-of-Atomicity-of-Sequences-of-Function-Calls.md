@@ -5,6 +5,9 @@
 # Usage
 
 # Contact
+If you have any questions, do not hesitate to contact the tool/method authors:
+* Dominik Harmim <<xharmi00@stud.fit.vutbr.cz>>
+* [Tomáš Vojnar](http://www.fit.vutbr.cz/~vojnar) <<vojnar@fit.vutbr.cz>>
 
 # Related Papers
 1. Harmim, D. [Static Analysis Using Facebook Infer to Find Atomicity Violations](https://www.vutbr.cz/en/students/final-thesis/detail/122011). Brno, 2019. Bachelor's thesis. Brno University of Technology, Faculty of Information Technology. Supervisor prof. Ing. Tomáš Vojnar, Ph.D.

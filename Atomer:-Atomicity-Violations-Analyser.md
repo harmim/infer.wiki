@@ -23,7 +23,7 @@ void f(int *array)
 }
 ```
 
-In the second phase, it is reported atomicity violation because the functions `index_of, set` are not called atomically in the function `g`.
+In the second phase, it is reported atomicity violation because the functions `index_of` and `set` from the atomic set are not called atomically in the function `g`.
 ```c
 void g(int *array)
 {

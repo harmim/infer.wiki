@@ -2,8 +2,8 @@
 Atomer is a static analyser that detects atomicity violations. It is implemented as a module of [Facebook Infer](https://fbinfer.com) (an open-source static analysis framework). Atomer works on the level of sequences of function calls. It is based on the assumption that sequences executed atomically once should probably be executed always atomically. The implementation particularly targets C/C++ programs that use PThread locks. It adapts the technique of contracts for concurrency.
 
 The analysis is divided into two parts (phases of the analysis):
-1. Detection of sequences of function calls that are likely to execute atomically (atomic sequences).
-2. Detection of cases where the atomicity is broken (violations of the atomic sequences).
+1. Detection of sets of function calls that are likely to execute atomically (atomic sets).
+2. Detection of cases where the atomicity is broken (violations of the atomic sets).
 
 These phases of the analysis and its workflow are illustrated in below:
 <p align="center">
@@ -11,7 +11,7 @@ These phases of the analysis and its workflow are illustrated in below:
 </p>
 
 ## Example
-In the first phase of the analysis, functions `index_of` and `set` are stored as an atomic sequence because
+In the first phase of the analysis, functions `index_of` and `set` are stored into an atomic set because
 they appear in an atomic block in the function `f`.
 ```c
 void f(int *array)
@@ -23,7 +23,7 @@ void f(int *array)
 }
 ```
 
-In the second phase, it is reported atomicity violation because the atomic sequence `index_of, set` is not called atomically in the function `g`.
+In the second phase, it is reported atomicity violation because the functions `index_of, set` are not called atomically in the function `g`.
 ```c
 void g(int *array)
 {
@@ -32,7 +32,7 @@ void g(int *array)
 }
 ```
 
-The implementation of Atomer can be found in a [GitHub repository](https://github.com/harmim/infer/tree/atomicity), which is a fork of the official repository of Facebook Infer, in a branch `atomicity`.
+The implementation of Atomer can be found in a [GitHub repository](https://github.com/harmim/infer/tree/atomicity-sets), which is a fork of the official repository of Facebook Infer, in a branch `atomicity-sets`.
 
 More details about Atomer can be found in the [Related Papers section](https://github.com/harmim/infer/wiki/Atomer:-Atomicity-Violations-Analyser#related-papers).
 
@@ -58,7 +58,7 @@ git clone git@github.com:harmim/infer.git
 cd infer
 
 # checkout Atomer branch
-git checkout atomicity
+git checkout atomicity-sets
 
 # build Facebook Infer
 ./build-infer.sh clang
@@ -83,15 +83,15 @@ infer run -- make <target>
 Many other build systems may be used, see https://fbinfer.com/docs/analyzing-apps-or-projects.html.
 
 ## Running Atomer
-Atomer is deactivated by default. The analysis have to be executed twice (it has two phases). Each phase runs with a different command line option. The first phase derives sequences of functions that should be executed
-atomically into the file `infer-atomicity-out/atomic-sequences`. The second phase then detects atomicity violations according to this file. So, the analysis can be triggered using the following commands:
+Atomer is deactivated by default. The analysis have to be executed twice (it has two phases). Each phase runs with a different command line option. The first phase derives sets of functions that should be executed
+atomically into the file `infer-atomicity-out/atomic-sets`. The second phase then detects atomicity violations according to this file. So, the analysis can be triggered using the following commands:
 ```bash
-infer run --atomic-sequences-only -- gcc -c sourc_file.c
+infer run --atomic-sets-only -- gcc -c sourc_file.c
 infer run --atomicity-violations-only -- gcc -c sourc_file.c
 ```
 Or it can be triggered along with other analyses that Facebook Infer provides:
 ```bash
-infer run --atomic-sequences -- gcc -c sourc_file.c
+infer run --atomic-sets -- gcc -c sourc_file.c
 infer run --atomicity-violations -- gcc -c sourc_file.c
 ```
 
@@ -100,10 +100,10 @@ Atomer prints all detected atomicity violations to the standard output and to th
 
 #### Example Output
 ```
-$ infer run --atomic-sequences-only -- gcc -c alsa-utils-1.1.0_alsaloop_alsaloop.c
+$ infer run --atomic-sets-only -- gcc -c alsa-utils-1.1.0_alsaloop_alsaloop.c
 Capturing in make/cc mode...
 Found 1 source file to analyze in /.../infer-out
-Detection of atomic sequences produced an output into file '/.../infer-atomicity-out/atomic-sequences'.
+Detection of atomic sets produced an output into file '/.../infer-atomicity-out/atomic-sets'.
 
 
   No issues found

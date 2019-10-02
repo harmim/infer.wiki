@@ -7,7 +7,7 @@ The analysis is divided into two parts (phases of the analysis):
 
 These phases of the analysis and its workflow are illustrated in below:
 <p align="center">
-<img src="https://github.com/harmim/vut-ibt/blob/master/text/figures/analyser_proposal.png" alt="Atomer Architecture" width="450">
+<img src="https://github.com/harmim/vut-ibt/blob/master/text/figures/analyser_proposal_sets.png" alt="Atomer Architecture" width="450">
 </p>
 
 ## Example

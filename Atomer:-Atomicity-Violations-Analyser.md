@@ -97,7 +97,7 @@ infer run --atomicity-violations -- gcc -c sourc_file.c
 
 #### Options
 - `--atomic-sets-widen-limit int`: The maximum number of iterations in a widening operator in the first phase. Default value is 5.
-- `--atomicity-violations-widen-limit int`: The maximum number of iterations in a widening operator in the first phase. Default value is 1000.
+- `--atomicity-violations-widen-limit int`: The maximum number of iterations in a widening operator in the second phase. Default value is 1000.
 
 ### Output
 Atomer prints all detected atomicity violations to the standard output and to the file `infer-out/bugs.txt`.

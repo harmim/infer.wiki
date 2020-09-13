@@ -143,3 +143,23 @@ If you have any questions, do not hesitate to contact the tool/method authors:
 
 # License
 Atomer is [MIT-licensed](https://github.com/harmim/infer/blob/master/LICENSE).
+
+# Acknowledgements
+Development of this tool has been supported by AQUAS project (Aggregated Quality Assurance for
+Systems, https://aquas-project.eu). This project has received funding from the Electronic Component
+Systems for European Leadership Joint Undertaking under grant agreement No 737475. This Joint
+Undertaking receives support from the European Union’s Horizon 2020 research and innovation
+programme and Spain, France, United Kingdom, Austria, Italy, Czech Republic, Germany.
+
+This tool as well as the information provided on this web page reflects only the author’s view and
+ECSEL JU is not responsible for any use that may be made of the information it contains.
+
+<p align="center">
+<img src="https://europa.eu/european-union/sites/europaeu/files/contact_detail_logos/ecsel_joint_undertaking.jpg" alt="ECSEL Joint Undertaking" width="200">
+</p>
+
+<p align="center">
+<img src="https://europa.eu/european-union/sites/europaeu/files/docs/body/flag_yellow_low.jpg" alt="EU" width="200">
+<br>
+This project is co-funded by the European Union
+</p>

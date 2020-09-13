@@ -157,7 +157,6 @@ ECSEL JU is not responsible for any use that may be made of the information it c
 <p align="center">
 <img src="https://europa.eu/european-union/sites/europaeu/files/contact_detail_logos/ecsel_joint_undertaking.jpg" alt="ECSEL Joint Undertaking" width="200">
 </p>
-
 <p align="center">
 <img src="https://europa.eu/european-union/sites/europaeu/files/docs/body/flag_yellow_low.jpg" alt="EU" width="200">
 <br>

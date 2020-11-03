@@ -102,8 +102,23 @@ infer run --atomicity-violations-only -- javac sourc_file.java
 For advanced usage, see https://fbinfer.com/docs/infer-workflow, https://fbinfer.com/docs/analyzing-apps-or-projects.
 
 #### Options
-- `--atomic-sets-widen-limit int`: The maximum number of iterations in a widening operator in the first phase. Default value is 5.
-- `--atomicity-violations-widen-limit int`: The maximum number of iterations in a widening operator in the second phase. Default value is 1000.
+See `man infer` or `man infer-analyze`.
+- `--atomic-sets-widen-limit int`
+  * Specify the maximum number of iterations in a widening operator in the 'atomic-sets' checker. Under-approximation after specified loop iterations. The default value is 5.
+- `--atomicity-violations-widen-limit int`
+  * Specify the maximum number of iterations in a widening operator in the 'atomicity-violations' checker. Under-approximation after specified loop iterations. The default value is 1000.
+- `--atomicity-ignored-function-calls file`
+  * Specify a file with function names whose calls should be ignored during the analysis of 'atomic-sets' and 'atomicity-violations' checkers.
+- `--atomicity-ignored-function-analyses file`
+  * Specify a file with function names whose analysis should be ignored during the analysis of 'atomic-sets' and 'atomicity-violations' checkers.
+- `--atomicity-allowed-function-calls file`
+  * Specify a file with function names whose calls should be allowed during the analysis of 'atomic-sets' and 'atomicity-violations' checkers. Other functions will be ignored.
+- `--atomicity-allowed-function-analyses file`
+  * Specify a file with function names whose analysis should be allowed during the analysis of 'atomic-sets' and 'atomicity-violations' checkers. Other functions will be ignored.
+- `--atomic-sets-locked-functions-limit int`
+  * Specify the maximum number of function calls that could appear in a critical section in the 'atomic-sets' checker. Critical sections with more function names will be ignored. The default value is 20.
+- `--atomic-sets-file-append bool`
+  * Specify whether functions should be appended to the atomic sets file instead of overriding in the 'atomic-sets' checker.
 
 ### Output
 Atomer prints all detected atomicity violations to the standard output and to the file `infer-out/report.txt`.

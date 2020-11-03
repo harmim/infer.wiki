@@ -94,40 +94,46 @@ Or it can be triggered along with other analyses that Facebook Infer provides:
 infer run --atomic-sets -- gcc -c sourc_file.c
 infer run --atomicity-violations -- gcc -c sourc_file.c
 ```
+To analyse Java programs, use the following commands:
+```bash
+infer run --atomic-sets-only -- javac sourc_file.java
+infer run --atomicity-violations-only -- javac sourc_file.java
+```
+For advanced usage, see https://fbinfer.com/docs/infer-workflow, https://fbinfer.com/docs/analyzing-apps-or-projects.
 
 #### Options
 - `--atomic-sets-widen-limit int`: The maximum number of iterations in a widening operator in the first phase. Default value is 5.
 - `--atomicity-violations-widen-limit int`: The maximum number of iterations in a widening operator in the second phase. Default value is 1000.
 
 ### Output
-Atomer prints all detected atomicity violations to the standard output and to the file `infer-out/bugs.txt`.
+Atomer prints all detected atomicity violations to the standard output and to the file `infer-out/report.txt`.
 
 #### Example Output
 ```
-$ infer run --atomic-sets-only -- gcc -c alsa-utils-1.1.0_alsaloop_alsaloop.c
+$ infer run --atomic-sets-only -- gcc -c main.cpp
 Capturing in make/cc mode...
 Found 1 source file to analyze in /.../infer-out
-Detection of atomic sets produced an output into file '/.../infer-atomicity-out/atomic-sets'.
-
+The detection of atomic sets produced an output into the file '/.../infer-atomicity-out/atomic-sets'.
+1/1 [################################################################################] 100% 248ms
 
   No issues found
 
-$ infer run --atomicity-violations-only -- gcc -c alsa-utils-1.1.0_alsaloop_alsaloop.c
+
+$ infer run --atomicity-violations-only -- gcc -c main.cpp
 Capturing in make/cc mode...
 Found 1 source file to analyze in /.../infer-out
+1/1 [################################################################################] 100% 228ms
+
+main.cpp:79: error: ATOMICITY_VIOLATION
+  Atomicity Violation! - Functions 'Test::f1' and 'Test::f2' should be called atomically.
+  77. 	void test_violations(void)
+  78. 	{
+  79. 		f1(); f2(); // (f1, f2)
+              ^
+  80. 	}
+  81. };
 
 Found 1 issue
-
-alsa-utils-1.1.0_alsaloop_alsaloop.c:6746: error: ATOMICITY_VIOLATION
-  Atomicity Violation! - Functions 'snd_pcm_access_name' and 'snd_pcm_format_name' should be called atomically.
-  6744.       return_value_snd_pcm_access_name$1=snd_pcm_access_name(lhandle->access);
-  6745.       const char *return_value_snd_pcm_format_name$2;
-  6746. >     return_value_snd_pcm_format_name$2=snd_pcm_format_name(lhandle->format);
-  6747.       snd_output_printf(loop->state, "    access = %s, format = %s, rate = %u, channels = %u\n", return_value_snd_pcm_access_name$1, return_value_snd_pcm_format_name$2, lhandle->rate, lhandle->channels);
-  6748.       snd_output_printf(loop->state, "    buffer_size = %u, period_size = %u, avail_min = %li\n", lhandle->buffer_size, lhandle->period_size, lhandle->avail_min);
-
-Summary of the reports
-
   ATOMICITY_VIOLATION: 1
 ```
 

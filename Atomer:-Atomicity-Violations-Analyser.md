@@ -80,7 +80,7 @@ Another option is to analyse the entire project with `Makefile` using the follow
 ```bash
 infer run -- make <target>
 ```
-Many other build systems may be used, see https://fbinfer.com/docs/analyzing-apps-or-projects.html.
+For advanced usage, see https://fbinfer.com/docs/infer-workflow. Many other build systems may be used, see https://fbinfer.com/docs/analyzing-apps-or-projects.
 
 ## Running Atomer
 Atomer is deactivated by default. The analysis have to be executed twice (it has two phases). Each phase runs with a different command line option. The first phase derives sets of functions that should be executed
@@ -99,7 +99,6 @@ To analyse Java programs, use the following commands:
 infer run --atomic-sets-only -- javac sourc_file.java
 infer run --atomicity-violations-only -- javac sourc_file.java
 ```
-For advanced usage, see https://fbinfer.com/docs/infer-workflow, https://fbinfer.com/docs/analyzing-apps-or-projects.
 
 #### Options
 See `man infer` or `man infer-analyze`.

@@ -42,9 +42,9 @@ _The whole installation process may be time-consuming._
 At first, it is required to install Facebook Infer's dependencies and then to compile Facebook
 Infer. Here are the prerequisites to be able to compile Facebook Infer on Linux:
 * `opam` >= 2.0.0
-* `python` 2.7
 * `pkg-config`
-* `gcc` >= 5.X or `clang` >= 3.4
+* `Java` (only needed for the Java analysis)
+* `gcc` >= 5.X or `clang` >= 3.4 (only needed for the C/Objective-C analysis)
 * `autoconf` >= 2.63
 * `automake` >= 1.11.1
 
@@ -60,8 +60,10 @@ cd infer
 # checkout Atomer branch
 git checkout atomicity-sets
 
-# build Facebook Infer
+# build Facebook Infer (for the Java analysis)
 ./build-infer.sh clang
+# build Facebook Infer (for the C/Objective-C analysis)
+./build-infer.sh java
 
 # install Facebook Infer system-wide
 sudo make install
@@ -75,6 +77,10 @@ Facebook Infer now should be installed and executable by the command `infer`. It
 In general, to analyse a C/C++ program with Facebook Infer, it can be done using the following command (for a single file):
 ```bash
 infer run -- gcc -c sourc_file.c
+```
+Java programs can be analysed using the following command:
+```bash
+infer run -- javac sourc_file.java
 ```
 Another option is to analyse the entire project with `Makefile` using the following:
 ```bash

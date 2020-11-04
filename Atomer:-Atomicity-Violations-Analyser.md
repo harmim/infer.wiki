@@ -124,6 +124,8 @@ See `man infer` or `man infer-analyze`.
   * Specify the maximum number of function calls that could appear in a critical section in the 'atomic-sets' checker. Critical sections with more function names will be ignored. The default value is 20.
 - `--atomic-sets-file-append bool`
   * Specify whether functions should be appended to the atomic sets file instead of overriding in the 'atomic-sets' checker.
+- `--atomic-sets-functions-depth-limit int`
+  * Specify the maximum depth in the hierarchy of function calls to which function calls will be considered during the 'atomic-sets' checker analysis. The default value is 10.
 
 ### Output
 Atomer prints all detected atomicity violations to the standard output and to the file `infer-out/report.txt`.

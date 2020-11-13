@@ -146,7 +146,7 @@ Capturing in make/cc mode...
 Found 1 source file to analyze in /.../infer-out
 1/1 [################################################################################] 100% 228ms
 
-main.cpp:79: error: ATOMICITY_VIOLATION
+main.cpp:79: error: Atomicity Violation
   Atomicity Violation! - Functions 'Test::f1' and 'Test::f2' should be called atomically.
   77. 	void test_violations(void)
   78. 	{
@@ -156,7 +156,8 @@ main.cpp:79: error: ATOMICITY_VIOLATION
   81. };
 
 Found 1 issue
-  ATOMICITY_VIOLATION: 1
+                Issue Type(ISSUED_TYPE_ID): #
+  Atomicity Violation(ATOMICITY_VIOLATION): 1
 ```
 
 # Contact

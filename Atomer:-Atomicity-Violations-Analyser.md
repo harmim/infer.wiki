@@ -60,10 +60,8 @@ cd infer
 # checkout Atomer branch
 git checkout atomicity-sets
 
-# build Facebook Infer (for the Java analysis)
-./build-infer.sh clang
-# build Facebook Infer (for the C/Objective-C analysis)
-./build-infer.sh java
+# build Facebook Infer
+[sudo] ./build-infer.sh [clang|java]
 
 # install Facebook Infer system-wide
 sudo make install

@@ -76,15 +76,15 @@ Facebook Infer now should be installed and executable by the command `infer`. It
 # Usage
 In general, to analyse a C/C++ program with Facebook Infer, it can be done using the following command (for a single file):
 ```bash
-infer run -- gcc -c sourc_file.c
+infer -- gcc -c sourc_file.c
 ```
 Java programs can be analysed using the following command:
 ```bash
-infer run -- javac sourc_file.java
+infer -- javac sourc_file.java
 ```
 Another option is to analyse the entire project with `Makefile` using the following:
 ```bash
-infer run -- make <target>
+infer -- make <target>
 ```
 For advanced usage, see https://fbinfer.com/docs/infer-workflow. Many other build systems may be used, see https://fbinfer.com/docs/analyzing-apps-or-projects.
 

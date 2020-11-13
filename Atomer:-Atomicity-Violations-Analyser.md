@@ -47,6 +47,8 @@ Infer. Here are the prerequisites to be able to compile Facebook Infer on Linux:
 * `gcc` >= 5.X or `clang` >= 3.4 (only needed for the C/Objective-C analysis)
 * `autoconf` >= 2.63
 * `automake` >= 1.11.1
+* `CMake` (only needed for the C/Objective-C analysis)
+* `Ninja` (optional, if you wish to use sequential linking when building the C/Objective-C analysis)
 
 Installation of Facebook Infer can be done using the following commands:
 ```bash

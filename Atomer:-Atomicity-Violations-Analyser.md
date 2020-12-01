@@ -144,6 +144,15 @@ The detection of atomic sets produced an output into the file '/.../infer-atomic
   No issues found
 
 
+$ cat infer-atomicity-out/atomic-sets
+Test::test_std_lock: {Test::f1, Test::f2} {Test::f1, Test::f2, Test::f3}
+Test::test_lock_guard: {Test::f1, Test::f2, Test::f3} {Test::f3}
+Test::test_std_mutex: {Test::f1, Test::f2} {Test::f1, Test::f2, Test::f3} {Test::f3}
+Test::test_unique_lock: {Test::f2, Test::f3} {Test::f3}
+
+# Number of (analysed functions; atomic sets; atomic functions): (4; 9; 18)
+
+
 $ infer run --atomicity-violations-only -- gcc -c main.cpp
 Capturing in make/cc mode...
 Found 1 source file to analyze in /.../infer-out

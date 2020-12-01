@@ -122,7 +122,7 @@ See `man infer` or `man infer-analyze`.
 - `--atomicity-allowed-function-calls file`
   * Specify a file with function names (one function name per a line; considered as a substring if the line starts with 'p' followed by a whitespace, an exact match otherwise) whose calls should be allowed during the analysis of 'atomic-sets' and 'atomicity-violations' checkers. Other functions will be ignored.
 - `--atomicity-allowed-function-analyses file`
-  * Specify a file with function names (one function name per a line; considered as a substring if the line starts with 'p' followed by a whitespace, an exact match otherwise) whose calls should be allowed during the analysis of 'atomic-sets' and 'atomicity-violations' checkers. Other functions will be ignored.
+  * Specify a file with function names (one function name per a line; considered as a substring if the line starts with 'p' followed by a whitespace, an exact match otherwise) whose analysis should be allowed during the analysis of 'atomic-sets' and 'atomicity-violations' checkers. Other functions will be ignored.
 - `--atomic-sets-locked-functions-limit int`
   * Specify the maximum number of function calls that could appear in a critical section in the 'atomic-sets' checker. Critical sections with more function names will be ignored. The default value is 20.
 - `--atomic-sets-file-append bool`

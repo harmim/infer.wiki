@@ -116,13 +116,13 @@ See `man infer` or `man infer-analyze`.
 - `--atomicity-violations-widen-limit int`
   * Specify the maximum number of iterations in a widening operator in the 'atomicity-violations' checker. Under-approximation after specified loop iterations. The default value is 1000.
 - `--atomicity-ignored-function-calls file`
-  * Specify a file with function names (one function name per a line; considered as a substring if the line starts with 'p[ ]+', an exact match otherwise) whose calls should be ignored during the analysis of 'atomic-sets' and 'atomicity-violations' checkers.
+  * Specify a file with function names (one function name per a line; considered as a substring if the line starts with 'p' followed by a whitespace, an exact match otherwise) whose calls should be ignored during the analysis of 'atomic-sets' and 'atomicity-violations' checkers.
 - `--atomicity-ignored-function-analyses file`
-  * Specify a file with function names (one function name per a line; considered as a substring if the line starts with 'p[ ]+', an exact match otherwise) whose analysis should be ignored during the analysis of 'atomic-sets' and 'atomicity-violations' checkers.
+  * Specify a file with function names (one function name per a line; considered as a substring if the line starts with 'p' followed by a whitespace, an exact match otherwise) whose analysis should be ignored during the analysis of 'atomic-sets' and 'atomicity-violations' checkers.
 - `--atomicity-allowed-function-calls file`
-  * Specify a file with function names (one function name per a line; considered as a substring if the line starts with 'p[ ]+', an exact match otherwise) whose calls should be allowed during the analysis of 'atomic-sets' and 'atomicity-violations' checkers. Other functions will be ignored.
+  * Specify a file with function names (one function name per a line; considered as a substring if the line starts with 'p' followed by a whitespace, an exact match otherwise) whose calls should be allowed during the analysis of 'atomic-sets' and 'atomicity-violations' checkers. Other functions will be ignored.
 - `--atomicity-allowed-function-analyses file`
-  * Specify a file with function names (one function name per a line; considered as a substring if the line starts with 'p[ ]+', an exact match otherwise) whose calls should be allowed during the analysis of 'atomic-sets' and 'atomicity-violations' checkers. Other functions will be ignored.
+  * Specify a file with function names (one function name per a line; considered as a substring if the line starts with 'p' followed by a whitespace, an exact match otherwise) whose calls should be allowed during the analysis of 'atomic-sets' and 'atomicity-violations' checkers. Other functions will be ignored.
 - `--atomic-sets-locked-functions-limit int`
   * Specify the maximum number of function calls that could appear in a critical section in the 'atomic-sets' checker. Critical sections with more function names will be ignored. The default value is 20.
 - `--atomic-sets-file-append bool`

@@ -186,6 +186,8 @@ If you have any questions, do not hesitate to contact the tool/method authors:
 Atomer is [MIT-licensed](https://github.com/harmim/infer/blob/master/LICENSE).
 
 # Acknowledgements
+Development of this tool has been supported by the Arrowhead Tools project (https://www.arrowhead.eu/arrowheadtools). This project has received funding from the Electronic Component Systems for European Leadership Joint Undertaking under grant agreement No 826452. This Joint Undertaking receives support from the European Union’s Horizon 2020 research and innovation programme and multiple EU countries, including the Czech Republic.
+
 Development of this tool has been supported by the AQUAS project (Aggregated Quality Assurance for
 Systems, https://aquas-project.eu). This project has received funding from the Electronic Component
 Systems for European Leadership Joint Undertaking under grant agreement No 737475. This Joint

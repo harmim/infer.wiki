@@ -32,7 +32,7 @@ void g(int *array)
 }
 ```
 
-The implementation of Atomer can be found in a [GitHub repository](https://github.com/harmim/infer/tree/atomicity-sets), which is a fork of the official repository of Facebook Infer, in a branch `atomicity-sets`.
+The implementation of Atomer can be found in the [GitHub repository](https://github.com/harmim/infer/tree/atomicity-sets), which is a fork of the official repository of Facebook Infer, in a branch `atomicity-sets`.
 
 More details about Atomer can be found in the [Related Papers section](https://github.com/harmim/infer/wiki/Atomer:-Atomicity-Violations-Analyser#related-papers).
 
@@ -184,6 +184,10 @@ If you have any questions, do not hesitate to contact the tool/method authors:
 
 # License
 Atomer is [MIT-licensed](https://github.com/harmim/infer/blob/master/LICENSE).
+
+# Major Versions
+- The initial version 1.0 of Atomer created within the ECSEL project Aquas is available at: https://github.com/harmim/vut-ibt/raw/master/atomer-v1.0.tgz.
+- The current version is in the GitHub repository repository here: https://github.com/harmim/infer/tree/atomicity-sets.
 
 # Acknowledgements
 Development of this tool has been supported by the Arrowhead Tools project (https://www.arrowhead.eu/arrowheadtools). This project has received funding from the Electronic Component Systems for European Leadership Joint Undertaking under grant agreement No 826452. This Joint Undertaking receives support from the European Union’s Horizon 2020 research and innovation programme and multiple EU countries, including the Czech Republic.

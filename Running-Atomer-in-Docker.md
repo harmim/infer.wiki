@@ -4,7 +4,7 @@ Atomer can be easily built and run in [Docker](https://www.docker.com).
 
 At first, it is needed to install [Docker Engine](https://docs.docker.com/engine). It is available on a variety of Linux platforms, macOS, and Windows 10. Get it and follow the instructions from https://docs.docker.com/engine/install.
 
-# Docker images for building Atomer from source
+# Docker images for building Atomer from sources
 
 There are prepared Docker images for building Atomer from sources. Building the images can take a few hours. These `Dockerfiles` are available:
 - [`Dockerfile` for version 1.0.0](https://github.com/harmim/infer/blob/atomicity/docker/atomer-v1.0.0/Dockerfile),

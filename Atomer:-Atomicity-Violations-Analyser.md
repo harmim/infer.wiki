@@ -50,6 +50,8 @@ Infer. Here are the prerequisites to be able to compile Facebook Infer on Linux:
 * `CMake` (only needed for the C/Objective-C analysis)
 * `Ninja` (optional, if you wish to use sequential linking when building the C/Objective-C analysis)
 
+See the [Dockerfile](https://github.com/harmim/infer/blob/atomicity-sets/docker/atomer-v2.0.0/Dockerfile) of Atomer's version 2.0.0 for inspiration on how to install the dependencies on Linux. It includes the dependencies needed to build Infer on Debian 10 (buster).
+
 Installation of Facebook Infer can be done using the following commands:
 ```bash
 # clone Facebook Infer using HTTPS...

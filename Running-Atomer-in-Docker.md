@@ -20,7 +20,7 @@ curl -sL https://github.com/harmim/infer/archive/refs/tags/atomer-v2.0.0.tar.gz 
 
 # Docker images for running Atomer's binaries
 
-There are prepared Docker images for running pre-compiled Atomer's binary. Building the images can take, at most, a few minutes. These `Dockerfiles` are available:
+There are prepared Docker images for running pre-compiled Atomer's binaries. Building the images can take, at most, a few minutes. These `Dockerfiles` are available:
 - [`Dockerfile` for version 1.0.0](https://github.com/harmim/infer/blob/atomicity/docker/atomer-v1.0.0-bin/Dockerfile),
 - [`Dockerfile` for version 2.0.0](https://github.com/harmim/infer/blob/atomicity-sets/docker/atomer-v2.0.0-bin/Dockerfile).
 

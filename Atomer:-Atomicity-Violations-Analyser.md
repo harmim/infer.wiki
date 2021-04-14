@@ -75,6 +75,9 @@ The official installation manual can be found in https://github.com/harmim/infer
 
 Facebook Infer now should be installed and executable by the command `infer`. It is installed in `infer/bin`.
 
+## Docker
+Alternatively, see [how to run Atomer in Docker](https://github.com/harmim/infer/wiki/Running-Atomer-in-Docker). The installation is much simpler and faster.
+
 # Usage
 In general, to analyse a C/C++ program with Facebook Infer, it can be done using the following command (for a single file):
 ```bash

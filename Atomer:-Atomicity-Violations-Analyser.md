@@ -95,7 +95,7 @@ For advanced usage, see https://fbinfer.com/docs/infer-workflow. Many other buil
 
 ## Running Atomer
 Atomer is deactivated by default. The analysis have to be executed twice (it has two phases). Each phase runs with a different command line option. The first phase derives sets of functions that should be executed
-atomically into the file `infer-atomicity-out/atomic-sets`. The second phase then detects atomicity violations according to this file. So, the analysis can be triggered using the following commands:
+atomically into the file `atomic-sets`. The second phase then detects atomicity violations according to this file. So, the analysis can be triggered using the following commands:
 ```bash
 infer capture -- gcc -c sourc_file.c
 infer analyze --atomic-sets-only
@@ -145,13 +145,13 @@ Atomer prints all detected atomicity violations to the standard output and to th
 $ infer run --atomic-sets-only -- gcc -c main.cpp
 Capturing in make/cc mode...
 Found 1 source file to analyze in /.../infer-out
-The detection of atomic sets produced an output into the file '/.../infer-atomicity-out/atomic-sets'.
+The detection of atomic sets produced an output into the file '/.../atomic-sets'.
 1/1 [################################################################################] 100% 248ms
 
   No issues found
 ```
 ```
-$ cat infer-atomicity-out/atomic-sets
+$ cat atomic-sets
 Test::test_std_lock: {Test::f1, Test::f2} {Test::f1, Test::f2, Test::f3}
 Test::test_lock_guard: {Test::f1, Test::f2, Test::f3} {Test::f3}
 Test::test_std_mutex: {Test::f1, Test::f2} {Test::f1, Test::f2, Test::f3} {Test::f3}

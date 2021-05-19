@@ -95,7 +95,7 @@ For advanced usage, see https://fbinfer.com/docs/infer-workflow. Many other buil
 
 ## Running Atomer
 Atomer is deactivated by default. The analysis have to be executed twice (it has two phases). Each phase runs with a different command line option. The first phase derives sets of functions that should be executed
-atomically into the file `atomic-sets`. The second phase then detects atomicity violations according to this file. So, the analysis can be triggered using the following commands:
+atomically into a file `atomic-sets`. The second phase then detects atomicity violations according to this file. So, the analysis can be triggered using the following commands:
 ```bash
 infer capture -- gcc -c sourc_file.c
 infer analyze --atomic-sets-only
@@ -138,7 +138,7 @@ See `man infer` or `man infer-analyze`.
   * Specify the maximum expected level of ownership over the same lock object. An over-approximation of the number of times the lock has been acquired. The default value is 5.
 
 ### Output
-Atomer prints all detected atomicity violations to the standard output and to the file `infer-out/report.txt`.
+Atomer prints all detected atomicity violations to the standard output and to a file `infer-out/report.txt`.
 
 #### Example Output
 ```
@@ -185,9 +185,10 @@ If you have any questions, do not hesitate to contact the tool/method authors:
 * [Tomáš Vojnar](http://www.fit.vutbr.cz/~vojnar) <<vojnar@fit.vutbr.cz>>
 
 # Related Papers
-1. Harmim, D. [Static Analysis Using Facebook Infer to Find Atomicity Violations](https://www.fit.vut.cz/study/thesis/21689). Brno, 2019. Bachelor's thesis. Brno University of Technology, Faculty of Information Technology. Supervisor prof. Ing. Tomáš Vojnar, Ph.D.
-2. Harmim, D.; Marcin, V.; Pavela, O.: [Scalable Static Analysis Using Facebook Infer](http://excel.fit.vutbr.cz/submissions/2019/059/59.pdf). In _Proceedings of Excel@FIT'19_. Brno University of Technology, Faculty of Information Technology. 2019.
-3. Dias, R. J.; Ferreira, C.; Fiedor, J.; Lourenço, J. M.; Smrčka, A.; Sousa, D. G.; Vojnar, T.: [Verifying Concurrent Programs Using Contracts](https://ieeexplore.ieee.org/document/7927975). In _2017 IEEE International Conference on Software Testing, Verification and Validation_. ICST'17. Tokyo, Japan: IEEE. March 2017. ISBN 9781509060313. pp. 196–206. doi: 10.1109/ICST.2017.25.
+1. Harmim, D. [Advanced Static Analysis of Atomicity in Concurrent Programs through Facebook Infer](http://excel.fit.vutbr.cz/submissions/2021/057/57.pdf). In: _Proceedings of the Excel@FIT'21_. Brno, CZ: Brno University of Technology, Faculty of Information Technology, 2021.
+2. Harmim, D. [_Static Analysis Using Facebook Infer to Find Atomicity Violations_](https://www.fit.vut.cz/study/thesis/21689). Brno, CZ, 2019. Bachelor's thesis. Brno University of Technology, Faculty of Information Technology. Department of Intelligent Systems. Supervisor Vojnar, T.
+3. Harmim, D., Marcin, V., Pavela, O. [Scalable Static Analysis Using Facebook Infer](http://excel.fit.vutbr.cz/submissions/2019/059/59.pdf). In: _Proceedings of the Excel@FIT'19_. Brno, CZ: Brno University of Technology, Faculty of Information Technology, 2019.
+4. Dias, R. J., Ferreira, C., Fiedor, J.; Lourenço, J. M., Smrčka, A., Sousa, D. G., Vojnar, T. [Verifying Concurrent Programs Using Contracts](https://ieeexplore.ieee.org/document/7927975). In: _10th IEEE International Conference on Software Testing, Verification and Validation_. Tokyo, Japan: IEEE Computer Society, Los Alamitos, CA, USA, March 2017, p. 196–206. ICST'17. DOI: 10.1109/ICST.2017.25. ISBN 9781509060313.
 
 # License
 Atomer is [MIT-licensed](https://github.com/harmim/infer/blob/master/LICENSE).

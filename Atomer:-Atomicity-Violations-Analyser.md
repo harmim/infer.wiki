@@ -211,10 +211,10 @@ This tool as well as the information provided on this web page reflects only the
 ECSEL JU is not responsible for any use that may be made of the information it contains.
 
 <p align="center">
-<img src="https://europa.eu/european-union/sites/europaeu/files/contact_detail_logos/ecsel_joint_undertaking.jpg" alt="ECSEL Joint Undertaking" width="200">
+<img src="https://european-union.europa.eu/sites/default/files/styles/oe_theme_medium_no_crop/public/2021-02/ecsel_joint_undertaking.jpg" alt="ECSEL Joint Undertaking" width="200">
 </p>
 <p align="center">
-<img src="https://europa.eu/european-union/sites/europaeu/files/docs/body/flag_yellow_low.jpg" alt="EU" width="200">
+<img src="https://european-union.europa.eu/themes/contrib/oe_theme/dist/eu/images/logo/standard-version/positive/logo-eu--en.svg" alt="EU" width="200">
 <br>
 This project is co-funded by the European Union
 </p>

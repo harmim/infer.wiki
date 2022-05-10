@@ -1,1 +1,1 @@
-Dominik Harmim <xharmi00@stud.fit.vutbr.cz>
+[Dominik Harmim](https://www.fit.vut.cz/person/iharmim) <iharmim@fit.vut.cz>

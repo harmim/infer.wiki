@@ -204,15 +204,15 @@ Atomer is [MIT-licensed](https://github.com/harmim/infer/blob/master/LICENSE).
 - The current version of Atomer is in the GitHub repository https://github.com/harmim/infer/tree/atomicity-sets.
 
 # Acknowledgements
-Development of this tool has been supported by the Arrowhead Tools project (https://www.arrowhead.eu/arrowheadtools). This project has received funding from the Electronic Component Systems for European Leadership Joint Undertaking under grant agreement No 826452. This Joint Undertaking receives support from the European Union’s Horizon 2020 research and innovation programme and multiple EU countries, including the Czech Republic.
+Development of this tool has been supported by the Arrowhead Tools project (https://www.arrowhead.eu/arrowheadtools). This project has received funding from the Electronic Component Systems for European Leadership Joint Undertaking under grant agreement No. 826452. This Joint Undertaking receives support from the European Union's Horizon 2020 research and innovation programme and multiple EU countries, including the Czech Republic.
 
 Development of this tool has been supported by the AQUAS project (Aggregated Quality Assurance for
 Systems, https://aquas-project.eu). This project has received funding from the Electronic Component
-Systems for European Leadership Joint Undertaking under grant agreement No 737475. This Joint
-Undertaking receives support from the European Union’s Horizon 2020 research and innovation
+Systems for European Leadership Joint Undertaking under grant agreement No. 737475. This Joint
+Undertaking receives support from the European Union's Horizon 2020 research and innovation
 programme and Spain, France, United Kingdom, Austria, Italy, Czech Republic, Germany.
 
-This tool as well as the information provided on this web page reflects only the author’s view and
+This tool as well as the information provided on this web page reflects only the author's view and
 ECSEL JU is not responsible for any use that may be made of the information it contains.
 
 <p align="center">

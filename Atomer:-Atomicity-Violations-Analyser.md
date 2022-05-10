@@ -32,7 +32,7 @@ void g(int *array)
 }
 ```
 
-The implementation of Atomer can be found in the [GitHub repository](https://github.com/harmim/infer/tree/atomicity-sets), which is a fork of the official repository of Facebook Infer, in a branch `atomicity-sets`.
+The implementation of Atomer can be found in the [GitHub repository](https://github.com/harmim/infer/tree/atomicity-sets), which is a fork of the official repository of Facebook Infer, in branch `atomicity-sets`.
 
 More details about Atomer can be found in the [Related Papers section](https://github.com/harmim/infer/wiki/Atomer:-Atomicity-Violations-Analyser#related-papers).
 

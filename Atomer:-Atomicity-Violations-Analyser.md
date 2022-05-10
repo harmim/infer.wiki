@@ -37,7 +37,7 @@ The implementation of Atomer can be found in the [GitHub repository](https://git
 More details about Atomer can be found in the [Related Papers section](https://github.com/harmim/infer/wiki/Atomer:-Atomicity-Violations-Analyser#related-papers).
 
 # Installation
-_The whole installation process may be time-consuming._
+_The whole installation process may be quite time-consuming._
 
 At first, it is required to install Facebook Infer's dependencies and then to compile Facebook
 Infer. Here are the prerequisites to be able to compile Facebook Infer on Linux:
@@ -52,7 +52,7 @@ Infer. Here are the prerequisites to be able to compile Facebook Infer on Linux:
 
 See the [`Dockerfile`](https://github.com/harmim/infer/blob/atomicity-sets/docker/atomer-v2.0.0/Dockerfile) of Atomer's version 2.0.0 for inspiration on how to install the dependencies on Linux. It includes the dependencies needed to build Infer on Debian 10 (buster).
 
-Installation of Facebook Infer can be done using the following commands:
+The installation of Facebook Infer can be done using the following commands:
 ```bash
 # clone Facebook Infer using HTTPS...
 git clone https://github.com/harmim/infer.git
@@ -65,13 +65,15 @@ cd infer
 git checkout atomicity-sets
 
 # build Facebook Infer
-[sudo] ./build-infer.sh [clang|java]
+./build-infer.sh
+make -j
 
 # install Facebook Infer system-wide
 sudo make install
+sudo chown -R $USER .
 ```
 
-The official installation manual can be found in https://github.com/harmim/infer/blob/atomicity-sets/INSTALL.md.
+The official installation manual can be found in [INSTALL.md](https://github.com/harmim/infer/blob/atomicity-sets/INSTALL.md).
 
 Facebook Infer now should be installed and executable by the command `infer`. It is installed in `infer/bin`.
 

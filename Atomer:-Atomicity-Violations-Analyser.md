@@ -12,7 +12,7 @@ These phases of the analysis and its workflow are illustrated in below:
 
 ## Example
 In the first phase of the analysis, functions `index_of` and `set` are stored into an atomic set because
-they appear in an atomic block in the function `f`.
+they appear in an atomic block in function `f`.
 ```c
 void f(int *array)
 {

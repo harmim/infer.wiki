@@ -192,8 +192,8 @@ If you have any questions, do not hesitate to contact the tool/method authors:
 # Related Papers
 1. Harmim, D. [Advanced Static Analysis of Atomicity in Concurrent Programs through Facebook Infer](http://excel.fit.vutbr.cz/submissions/2021/057/57.pdf). In: _Proceedings of the Excel@FIT'21_. Brno, CZ: Brno University of Technology, Faculty of Information Technology, 2021.
 2. Harmim, D. [_Static Analysis Using Facebook Infer to Find Atomicity Violations_](https://www.fit.vut.cz/study/thesis/21689). Brno, CZ, 2019. Bachelor's thesis. Brno University of Technology, Faculty of Information Technology. Department of Intelligent Systems. Supervisor Vojnar, T.
-3. Harmim, D., Marcin, V., Pavela, O. [Scalable Static Analysis Using Facebook Infer](http://excel.fit.vutbr.cz/submissions/2019/059/59.pdf). In: _Proceedings of the Excel@FIT'19_. Brno, CZ: Brno University of Technology, Faculty of Information Technology, 2019.
-4. Dias, R. J., Ferreira, C., Fiedor, J.; Lourenço, J. M., Smrčka, A., Sousa, D. G., Vojnar, T. [Verifying Concurrent Programs Using Contracts](https://ieeexplore.ieee.org/document/7927975). In: _10th IEEE International Conference on Software Testing, Verification and Validation_. Tokyo, Japan: IEEE Computer Society, Los Alamitos, CA, USA, March 2017, p. 196–206. ICST'17. DOI: 10.1109/ICST.2017.25. ISBN 9781509060313.
+3. Harmim, D.; Marcin, V.; Pavela, O. [Scalable Static Analysis Using Facebook Infer](http://excel.fit.vutbr.cz/submissions/2019/059/59.pdf). In: _Proceedings of the Excel@FIT'19_. Brno, CZ: Brno University of Technology, Faculty of Information Technology, 2019.
+4. Dias, R. J.; Ferreira, C.; Fiedor, J.; Lourenço, J. M.; Smrčka, A.; Sousa, D. G.; Vojnar, T. [Verifying Concurrent Programs Using Contracts](https://ieeexplore.ieee.org/document/7927975). In: _10th IEEE International Conference on Software Testing, Verification and Validation_. Tokyo, Japan: IEEE Computer Society, Los Alamitos, CA, USA, March 2017, p. 196–206. ICST'17. DOI: 10.1109/ICST.2017.25. ISBN 9781509060313.
 
 # License
 Atomer is [MIT-licensed](https://github.com/harmim/infer/blob/atomicity-sets/LICENSE).

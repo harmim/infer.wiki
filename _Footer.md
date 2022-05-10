@@ -1,1 +1,1 @@
-[Dominik Harmim](https://www.fit.vut.cz/person/iharmim) <iharmim@fit.vut.cz>
+[Dominik Harmim](https://www.fit.vut.cz/person/iharmim) <<iharmim@fit.vut.cz>>

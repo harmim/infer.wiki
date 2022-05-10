@@ -78,7 +78,7 @@ sudo chown -R $USER .
 
 The official installation manual can be found in [`INSTALL.md`](https://github.com/harmim/infer/blob/atomicity-sets/INSTALL.md).
 
-Facebook Infer now should be installed and executable by the command `infer`. It is installed in `infer/bin`.
+Facebook Infer now should be installed and executable by command `infer`. It is installed in `infer/bin`.
 
 ## Docker
 Alternatively, see [how to run Atomer in Docker](https://github.com/harmim/infer/wiki/Running-Atomer-in-Docker). The installation is much simpler and faster.

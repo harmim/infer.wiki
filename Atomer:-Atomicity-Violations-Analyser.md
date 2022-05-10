@@ -199,7 +199,7 @@ If you have any questions, do not hesitate to contact the tool/method authors:
 Atomer is [MIT-licensed](https://github.com/harmim/infer/blob/atomicity-sets/LICENSE).
 
 # Major Versions
-- The initial version 1.0.0 of Atomer created within the H2020 ECSEL project AQUAS is available at https://github.com/harmim/vut-ibt/raw/master/atomer-v1.0.tgz. There is also a GitHub release https://github.com/harmim/infer/releases/tag/atomer-v1.0.0 which also contains binaries.
+- The initial version 1.0.0 of Atomer created within the H2020 ECSEL project AQUAS is available at https://github.com/harmim/vut-ibt/raw/master/atomer-v1.0.tgz. There is also a GitHub release https://github.com/harmim/infer/releases/tag/atomer-v1.0.0, which also contains binaries.
 - The second major version 2.0.0 of Atomer created within the H2020 ECSEL projects Arrowhead Tools and VALU3S is available in a GitHub release https://github.com/harmim/infer/releases/tag/atomer-v2.0.0. It contains the source code as well as binaries.
 - The current version of Atomer is in the GitHub repository https://github.com/harmim/infer/tree/atomicity-sets.
 

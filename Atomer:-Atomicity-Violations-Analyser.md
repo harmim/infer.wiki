@@ -221,5 +221,5 @@ ECSEL JU is not responsible for any use that may be made of the information it c
 <p align="center">
 <img src="https://european-union.europa.eu/themes/contrib/oe_theme/dist/eu/images/logo/standard-version/positive/logo-eu--en.svg" alt="EU" width="200">
 <br>
-This project is co-funded by the European Union
+This project is co-funded by the European Union.
 </p>

@@ -42,15 +42,18 @@ _The whole installation process may be quite time-consuming._
 At first, it is required to install Facebook Infer's dependencies and then to compile Facebook
 Infer. Here are the prerequisites to be able to compile Facebook Infer on Linux:
 * `opam` >= 2.0.0
+* `sqlite`
 * `pkg-config`
 * `Java` (only needed for the Java analysis)
 * `gcc` >= 5.X or `clang` >= 3.4 (only needed for the C/Objective-C analysis)
 * `autoconf` >= 2.63
 * `automake` >= 1.11.1
+* `gmp`
+* `mpfr`
 * `CMake` (only needed for the C/Objective-C analysis)
 * `Ninja` (optional, if you wish to use sequential linking when building the C/Objective-C analysis)
 
-See the [`Dockerfile`](https://github.com/harmim/infer/blob/atomicity-sets/docker/atomer-v2.0.0/Dockerfile) of Atomer's version 2.0.0 for inspiration on how to install the dependencies on Linux. It includes the dependencies needed to build Infer on Debian 10 (buster).
+See Atomer's [`Dockerfile`](https://github.com/harmim/infer/blob/atomicity-sets/docker/atomer-master/Dockerfile) for inspiration on how to install the dependencies on Linux. It includes the dependencies needed to build Infer on Debian 11 (bullseye). Next, see the Atomer's GitHub Actions [workflow file](https://github.com/harmim/infer/blob/atomicity-sets/.github/workflows/atomer.yml) for inspiration on how to install the dependencies on Linux (Ubuntu) and macOS.
 
 The installation of Facebook Infer can be done using the following commands:
 ```bash
@@ -69,11 +72,11 @@ git checkout atomicity-sets
 make -j
 
 # install Facebook Infer system-wide
-sudo make install
+sudo make install -j BUILD_MODE=opt
 sudo chown -R $USER .
 ```
 
-The official installation manual can be found in [INSTALL.md](https://github.com/harmim/infer/blob/atomicity-sets/INSTALL.md).
+The official installation manual can be found in [`INSTALL.md`](https://github.com/harmim/infer/blob/atomicity-sets/INSTALL.md).
 
 Facebook Infer now should be installed and executable by the command `infer`. It is installed in `infer/bin`.
 

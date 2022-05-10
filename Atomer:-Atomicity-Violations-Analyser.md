@@ -181,7 +181,7 @@ Found 1 issue
 
 # Contact
 If you have any questions, do not hesitate to contact the tool/method authors:
-* Dominik Harmim <<xharmi00@stud.fit.vutbr.cz>>
+* [Dominik Harmim](https://www.fit.vut.cz/person/iharmim) <<iharmim@fit.vut.cz>>
 * [Tomáš Vojnar](http://www.fit.vutbr.cz/~vojnar) <<vojnar@fit.vutbr.cz>>
 
 # Related Papers

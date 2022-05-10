@@ -196,7 +196,7 @@ If you have any questions, do not hesitate to contact the tool/method authors:
 4. Dias, R. J., Ferreira, C., Fiedor, J.; Lourenço, J. M., Smrčka, A., Sousa, D. G., Vojnar, T. [Verifying Concurrent Programs Using Contracts](https://ieeexplore.ieee.org/document/7927975). In: _10th IEEE International Conference on Software Testing, Verification and Validation_. Tokyo, Japan: IEEE Computer Society, Los Alamitos, CA, USA, March 2017, p. 196–206. ICST'17. DOI: 10.1109/ICST.2017.25. ISBN 9781509060313.
 
 # License
-Atomer is [MIT-licensed](https://github.com/harmim/infer/blob/master/LICENSE).
+Atomer is [MIT-licensed](https://github.com/harmim/infer/blob/atomicity-sets/LICENSE).
 
 # Major Versions
 - The initial version 1.0.0 of Atomer created within the H2020 ECSEL project AQUAS is available at https://github.com/harmim/vut-ibt/raw/master/atomer-v1.0.tgz. There is also a GitHub release https://github.com/harmim/infer/releases/tag/atomer-v1.0.0 which also contains binaries.

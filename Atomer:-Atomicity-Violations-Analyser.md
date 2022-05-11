@@ -119,7 +119,7 @@ infer analyze --atomic-sets-only
 infer analyze --atomicity-violations-only
 ```
 
-#### Options
+### Options
 See `man infer` or `man infer-analyze`.
 - `--atomic-sets-widen-limit int`
   * Specify the maximum number of iterations in a widening operator in the 'atomic-sets' checker. Under-approximation after specified loop iterations. The default value is 5.

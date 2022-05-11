@@ -8,7 +8,8 @@ At first, it is needed to install [Docker Engine](https://docs.docker.com/engine
 
 There are prepared Docker images for building Atomer from sources. Building the images can take a few hours. These `Dockerfiles` are available:
 - [`Dockerfile` for version 1.0.0](https://github.com/harmim/infer/blob/atomicity-sets/docker/atomer-v1.0.0/Dockerfile),
-- [`Dockerfile` for version 2.0.0](https://github.com/harmim/infer/blob/atomicity-sets/docker/atomer-v2.0.0/Dockerfile).
+- [`Dockerfile` for version 2.0.0](https://github.com/harmim/infer/blob/atomicity-sets/docker/atomer-v2.0.0/Dockerfile),
+- [`Dockerfile` for the `master` version](https://github.com/harmim/infer/blob/atomicity-sets/docker/atomer-master/Dockerfile).
 
 The images are based on Debian Linux. After running containers built from these images, Facebook Infer with Atomer will be compiled and installed system-wide. Moreover, `/infer-atomer-vX.X.X.tar.xz` will contain a binary release of this version ready to distribute.
 

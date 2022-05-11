@@ -86,11 +86,11 @@ Alternatively, see [how to run Atomer in Docker](https://github.com/harmim/infer
 # Usage
 In general, to analyse a C/C++ program with Facebook Infer, it can be done using the following command (for a single file):
 ```bash
-infer -- gcc -c sourc_file.c
+infer -- gcc -c file.c
 ```
 Java programs can be analysed using the following command:
 ```bash
-infer -- javac sourc_file.java
+infer -- javac file.java
 ```
 Another option is to analyse the entire project with `Makefile` using the following:
 ```bash
@@ -102,19 +102,19 @@ For advanced usage, see the [Infer workflow](https://fbinfer.com/docs/infer-work
 Atomer is deactivated by default. The analysis have to be executed twice (it has two phases). Each phase runs with a different command line option. The first phase derives sets of functions that should be executed
 atomically into a file `atomic-sets`. The second phase then detects atomicity violations according to this file. So, the analysis can be triggered using the following commands:
 ```bash
-infer capture -- gcc -c sourc_file.c
+infer capture -- gcc -c file.c
 infer analyze --atomic-sets-only
 infer analyze --atomicity-violations-only
 ```
 Or it can be triggered along with other analyses that Facebook Infer provides:
 ```bash
-infer capture -- gcc -c sourc_file.c
+infer capture -- gcc -c file.c
 infer analyze --atomic-sets
 infer analyze --atomicity-violations
 ```
 To analyse Java programs, use the following commands:
 ```bash
-infer capture -- javac sourc_file.java
+infer capture -- javac file.java
 infer analyze --atomic-sets-only
 infer analyze --atomicity-violations-only
 ```

@@ -100,7 +100,7 @@ For advanced usage, see the [Infer workflow](https://fbinfer.com/docs/infer-work
 
 ## Running Atomer
 Atomer is deactivated by default. The analysis have to be executed twice (it has two phases). Each phase runs with a different command line option. The first phase derives sets of functions that should be executed
-atomically into a file `atomic-sets`. The second phase then detects atomicity violations according to this file. So, the analysis can be triggered using the following commands:
+atomically into file `atomic-sets`. The second phase then detects atomicity violations according to this file. So, the analysis can be triggered using the following commands:
 ```bash
 infer capture -- gcc -c file.c
 infer analyze --atomic-sets-only

@@ -96,7 +96,7 @@ Another option is to analyse the entire project with `Makefile` using the follow
 ```bash
 infer -- make <target>
 ```
-For advanced usage, see https://fbinfer.com/docs/infer-workflow. Many other build systems may be used, see https://fbinfer.com/docs/analyzing-apps-or-projects.
+For advanced usage, see the [Infer workflow](https://fbinfer.com/docs/infer-workflow). Many other build systems may be used, see [Analyzing apps or projects](https://fbinfer.com/docs/analyzing-apps-or-projects).
 
 ## Running Atomer
 Atomer is deactivated by default. The analysis have to be executed twice (it has two phases). Each phase runs with a different command line option. The first phase derives sets of functions that should be executed

@@ -1,3 +1,5 @@
+- [Installation](https://github.com/harmim/infer/wiki/Atomer:-Atomicity-Violations-Analyser#installation)
+- [Usage](https://github.com/harmim/infer/wiki/Atomer:-Atomicity-Violations-Analyser#usage)
 - [Contact](https://github.com/harmim/infer/wiki/Atomer:-Atomicity-Violations-Analyser#contact)
 - [Papers](https://github.com/harmim/infer/wiki/Atomer:-Atomicity-Violations-Analyser#related-papers)
 - [License](https://github.com/harmim/infer/wiki/Atomer:-Atomicity-Violations-Analyser#license)

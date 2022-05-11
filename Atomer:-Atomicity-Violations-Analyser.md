@@ -143,7 +143,7 @@ See `man infer` or `man infer-analyze`.
   * Specify the maximum expected level of ownership over the same lock object. An over-approximation of the number of times the lock has been acquired. The default value is 5.
 
 ### Output
-Atomer prints all detected atomicity violations to the standard output and to a file `infer-out/report.txt`.
+Atomer prints all detected atomicity violations to the standard output and to file `infer-out/report.txt`.
 
 #### Example Output
 ```

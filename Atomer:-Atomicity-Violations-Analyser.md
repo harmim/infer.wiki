@@ -143,15 +143,15 @@ See `man infer` or `man infer-analyze`.
   * Specify the maximum expected level of ownership over the same lock object. An over-approximation of the number of times the lock has been acquired. The default value is 5.
 
 ### Output
-Atomer prints all detected atomicity violations to the standard output and to file `infer-out/report.txt`.
+Atomer prints all detected atomicity violations to the standard output and to files `infer-out/report.txt`, `infer-out/report.json`.
 
 #### Example Output
 ```
 $ infer run --atomic-sets-only -- gcc -c main.cpp
 Capturing in make/cc mode...
 Found 1 source file to analyze in /.../infer-out
-The detection of atomic sets produced an output into the file '/.../atomic-sets'.
-1/1 [################################################################################] 100% 248ms
+The detection of atomic sets produced an output into file '/.../atomic-sets'.
+1/1 [################################################################################] 100% 127ms
 
   No issues found
 ```
@@ -165,10 +165,9 @@ Test::test_unique_lock: {Test::f2, Test::f3} {Test::f3}
 # Number of (analysed functions; atomic sets; atomic functions): (4; 9; 18)
 ```
 ```
-$ infer run --atomicity-violations-only -- gcc -c main.cpp
-Capturing in make/cc mode...
+$ infer analyze --atomicity-violations-only
 Found 1 source file to analyze in /.../infer-out
-1/1 [################################################################################] 100% 228ms
+1/1 [################################################################################] 100% 24.729ms
 
 main.cpp:79: error: Atomicity Violation
   Atomicity Violation! - Functions 'Test::f1' and 'Test::f2' should be called atomically.

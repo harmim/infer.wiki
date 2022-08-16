@@ -121,10 +121,6 @@ infer analyze --atomicity-violations-only
 
 ### Options
 See `man infer` or `man infer-analyze`.
-- `--atomic-sets-widen-limit int`
-  * Specify the maximum number of iterations in a widening operator in the 'atomic-sets' checker. Under-approximation after specified loop iterations. The default value is 5.
-- `--atomicity-violations-widen-limit int`
-  * Specify the maximum number of iterations in a widening operator in the 'atomicity-violations' checker. Under-approximation after specified loop iterations. The default value is 1000.
 - `--atomicity-ignored-function-calls path`
   * Specify a file with function names (one function name per a line; considered as a regexp if the line starts with 'R' followed by a whitespace, an exact match otherwise) whose calls should be ignored during the analysis of 'atomic-sets' and 'atomicity-violations' checkers.
 - `--atomicity-ignored-function-analyses path`
@@ -133,14 +129,20 @@ See `man infer` or `man infer-analyze`.
   * Specify a file with function names (one function name per a line; considered as a regexp if the line starts with 'R' followed by a whitespace, an exact match otherwise) whose calls should be allowed during the analysis of 'atomic-sets' and 'atomicity-violations' checkers. Other functions will be ignored.
 - `--atomicity-allowed-function-analyses path`
   * Specify a file with function names (one function name per a line; considered as a regexp if the line starts with 'R' followed by a whitespace, an exact match otherwise) whose analysis should be allowed during the analysis of 'atomic-sets' and 'atomicity-violations' checkers. Other functions will be ignored.
-- `--atomic-sets-locked-functions-limit int`
-  * Specify the maximum number of function calls that could appear in a critical section in the 'atomic-sets' checker. Critical sections with more function names will be ignored. The default value is 20.
-- `--atomic-sets-file-append`
-  * Specify whether functions should be appended to the atomic sets file instead of overriding in the 'atomic-sets' checker.
-- `--atomic-sets-functions-depth-limit int`
-  * Specify the maximum depth in the hierarchy of function calls to which function calls will be considered during the 'atomic-sets' checker analysis. The default value is 10.
 - `--atomicity-lock-level-limit int`
-  * Specify the maximum expected level of ownership over the same lock object. An over-approximation of the number of times the lock has been acquired. The default value is 5.
+  * Specify the maximum expected level of ownership over the same lock object. An over-approximation of the number of times the lock has been acquired. A default value is 5.
+- `--atomic-sets-widen-limit int`
+  * Specify the maximum number of iterations in a widening operator in the 'atomic-sets' checker. Under-approximation after specified loop iterations. A default value is 5.
+- `--atomic-sets-locked-functions-limit int`
+  * Specify the maximum number of function calls that could appear in a critical section in the 'atomic-sets' checker. Critical sections with more function names will be ignored. A default value is 20.
+- `--atomic-sets-file-append`
+  * Specify whether functions should be appended to the atomic sets file instead of overriding in the 'atomic-sets' checker. A default value is false.
+- `--atomic-sets-functions-depth-limit int`
+  * Specify the maximum depth in the hierarchy of function calls to which function calls will be considered during the 'atomic-sets' checker analysis. A default value is 10.
+- `--atomicity-violations-widen-limit int`
+  * Specify the maximum number of iterations in a widening operator in the 'atomicity-violations' checker. Under-approximation after specified loop iterations. A default value is 1000.
+- `--atomicity-violations-ignore-local-calls`
+  * Specify whether function calls on local objects should be ignored in the 'atomicity-violations' checker. A default value is true.
 
 ### Output
 Atomer prints all detected atomicity violations to the standard output and to files `infer-out/report.txt`, `infer-out/report.json`.

@@ -131,6 +131,8 @@ See `man infer` or `man infer-analyze`.
   * Specify a file with function names (one function name per a line; considered as a regexp if the line starts with 'R' followed by a whitespace, an exact match otherwise) whose analysis should be allowed during the analysis of 'atomic-sets' and 'atomicity-violations' checkers. Other functions will be ignored.
 - `--atomicity-lock-level-limit int`
   * Specify the maximum expected level of ownership over the same lock object. An over-approximation of the number of times the lock has been acquired. A default value is 5.
+- `--atomicity-allowed-classes path`
+  * Specify a file with class names (one class name per a line; considered as a regexp if the line starts with 'R' followed by a whitespace, an exact match otherwise) whose method calls should be allowed during the analysis of 'atomic-sets' and 'atomicity-violations' checkers. Other calls will be ignored.
 - `--atomic-sets-widen-limit int`
   * Specify the maximum number of iterations in a widening operator in the 'atomic-sets' checker. Under-approximation after specified loop iterations. A default value is 5.
 - `--atomic-sets-locked-functions-limit int`

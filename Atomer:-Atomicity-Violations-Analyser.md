@@ -121,32 +121,32 @@ infer analyze --atomicity-violations-only
 
 ### Options
 See `man infer` or `man infer-analyze`.
-- `--atomicity-ignored-function-calls path`
-  * Specify a file with function names (one function name per a line; considered as a regexp if the line starts with `R` followed by a whitespace, an exact match otherwise) whose calls should be ignored during the analysis of `atomic-sets` and `atomicity-violations` checkers.
-- `--atomicity-ignored-function-analyses path`
-  * Specify a file with function names (one function name per a line; considered as a regexp if the line starts with `R` followed by a whitespace, an exact match otherwise) whose analysis should be ignored during the analysis of `atomic-sets` and `atomicity-violations` checkers.
-- `--atomicity-allowed-function-calls path`
-  * Specify a file with function names (one function name per a line; considered as a regexp if the line starts with `R` followed by a whitespace, an exact match otherwise) whose calls should be allowed during the analysis of `atomic-sets` and `atomicity-violations` checkers. Other functions will be ignored.
-- `--atomicity-allowed-function-analyses path`
-  * Specify a file with function names (one function name per a line; considered as a regexp if the line starts with `R` followed by a whitespace, an exact match otherwise) whose analysis should be allowed during the analysis of `atomic-sets` and `atomicity-violations` checkers. Other functions will be ignored.
-- `--atomicity-lock-level-limit int`
-  * Specify the maximum expected level of ownership over the same lock object. An over-approximation of the number of times the lock has been acquired. A default value is `5`.
-- `--atomicity-allowed-classes path`
-  * Specify a file with class names (one class name per a line; considered as a regexp if the line starts with `R` followed by a whitespace, an exact match otherwise) whose method calls should be allowed during the analysis of `atomic-sets` and `atomicity-violations` checkers. Other calls will be ignored.
-- `--atomic-sets-widen-limit int`
-  * Specify the maximum number of iterations in a widening operator in the `atomic-sets` checker. Under-approximation after specified loop iterations. A default value is `5`.
-- `--atomic-sets-locked-functions-limit int`
-  * Specify the maximum number of function calls that could appear in a critical section in the `atomic-sets` checker. Critical sections with more function names will be ignored. A default value is `20`.
 - `--atomic-sets-file-append`
   * Specify whether functions should be appended to the atomic sets file instead of overriding in the `atomic-sets` checker. A default value is `false`.
 - `--atomic-sets-functions-depth-limit int`
   * Specify the maximum depth in the hierarchy of function calls to which function calls will be considered during the `atomic-sets` checker analysis. A default value is `10`.
 - `--atomic-sets-ignore-single-atomic-calls`
   * Specify whether function calls that appear just once in a critical section should be ignored in the `atomic-sets` checker. A default value is `false`.
-- `--atomicity-violations-widen-limit int`
-  * Specify the maximum number of iterations in a widening operator in the `atomicity-violations` checker. Under-approximation after specified loop iterations. A default value is `1000`.
+- `--atomic-sets-locked-functions-limit int`
+  * Specify the maximum number of function calls that could appear in a critical section in the `atomic-sets` checker. Critical sections with more function names will be ignored. A default value is `20`.
+- `--atomic-sets-widen-limit int`
+  * Specify the maximum number of iterations in a widening operator in the `atomic-sets` checker. Under-approximation after specified loop iterations. A default value is `5`.
+- `--atomicity-allowed-classes path`
+  * Specify a file with class names (one class name per a line; considered as a regexp if the line starts with `R` followed by a whitespace, an exact match otherwise) whose method calls should be allowed during the analysis of `atomic-sets` and `atomicity-violations` checkers. Other calls will be ignored.
+- `--atomicity-allowed-function-analyses path`
+  * Specify a file with function names (one function name per a line; considered as a regexp if the line starts with `R` followed by a whitespace, an exact match otherwise) whose analysis should be allowed during the analysis of `atomic-sets` and `atomicity-violations` checkers. Other functions will be ignored.
+- `--atomicity-allowed-function-calls path`
+  * Specify a file with function names (one function name per a line; considered as a regexp if the line starts with `R` followed by a whitespace, an exact match otherwise) whose calls should be allowed during the analysis of `atomic-sets` and `atomicity-violations` checkers. Other functions will be ignored.
+- `--atomicity-ignored-function-analyses path`
+  * Specify a file with function names (one function name per a line; considered as a regexp if the line starts with `R` followed by a whitespace, an exact match otherwise) whose analysis should be ignored during the analysis of `atomic-sets` and `atomicity-violations` checkers.
+- `--atomicity-ignored-function-calls path`
+  * Specify a file with function names (one function name per a line; considered as a regexp if the line starts with `R` followed by a whitespace, an exact match otherwise) whose calls should be ignored during the analysis of `atomic-sets` and `atomicity-violations` checkers.
+- `--atomicity-lock-level-limit int`
+  * Specify the maximum expected level of ownership over the same lock object. An over-approximation of the number of times the lock has been acquired. A default value is `5`.
 - `--atomicity-violations-ignore-local-calls`
   * Specify whether function calls on local objects should be ignored in the `atomicity-violations` checker. A default value is `true`.
+- `--atomicity-violations-widen-limit int`
+  * Specify the maximum number of iterations in a widening operator in the `atomicity-violations` checker. Under-approximation after specified loop iterations. A default value is `1000`.
 
 ### Output
 Atomer prints all detected atomicity violations to the standard output and to files `infer-out/report.txt`, `infer-out/report.json`.

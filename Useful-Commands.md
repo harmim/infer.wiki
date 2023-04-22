@@ -14,8 +14,8 @@
 - Atomer's tests: `./infer/tests/atomicity/atomer/run.sh`
 
 # Documentation
-- Generate manuals: `make manuals -j [BUILD_MODE=opt/dev-noerror]`
-- Generate an OCaml modules documentation: `make doc -j [BUILD_MODE=opt/dev-noerror]`
+- Generate manuals: `make manuals -j`
+- Generate an OCaml modules documentation: `make doc -j`
 
 # Code Formatting
 - `parallel ocamlformat -i ::: foo.ml bar.ml ...`

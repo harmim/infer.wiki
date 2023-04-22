@@ -7,7 +7,7 @@
 - Compilation only for types checking - fast (after the complete): `make check -j -C infer/src [BUILD_MODE=opt/dev-noerror]`
 
 # Installation
-- Installation: `sudo make install -j [BUILD_MODE=opt/dev-noerror]` and `sudo chown -R $USER .`
+- Installation: `sudo make install -j BUILD_MODE=opt` and `sudo chown -R $USER .`
 
 # Tests
 - Tests: `make test -j NDKBUILD=no [BUILD_MODE=opt/dev-noerror]`

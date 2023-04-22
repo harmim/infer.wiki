@@ -13,7 +13,7 @@
 - `make devsetup`
 
 # Tests
-- Tests: `make test -j NDKBUILD=no [BUILD_MODE=opt/dev-noerror]`
+- Tests: `make test -j NDKBUILD=no`
 - Atomer's tests: `./infer/tests/atomicity/atomer/run.sh`
 
 # Documentation

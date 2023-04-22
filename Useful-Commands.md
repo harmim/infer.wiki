@@ -9,6 +9,9 @@
 # Installation
 - Installation: `sudo make install -j BUILD_MODE=opt` and `sudo chown -R $USER .`
 
+# Dev setup
+- `make devsetup`
+
 # Tests
 - Tests: `make test -j NDKBUILD=no [BUILD_MODE=opt/dev-noerror]`
 - Atomer's tests: `./infer/tests/atomicity/atomer/run.sh`
@@ -19,6 +22,7 @@
 
 # Code Formatting
 - `parallel ocamlformat -i ::: foo.ml bar.ml ...`
+- `make fmt`
 
 # Analysis
 - Full analysis: `infer [run] ... -- ...`

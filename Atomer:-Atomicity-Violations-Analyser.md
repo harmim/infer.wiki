@@ -73,7 +73,7 @@ make -j
 
 # install Facebook Infer system-wide
 sudo make install -j BUILD_MODE=opt
-sudo chown -R $USER .
+sudo chown -R "$USER" .
 ```
 
 The official installation manual can be found in [`INSTALL.md`](https://github.com/harmim/infer/blob/atomicity-sets/INSTALL.md).

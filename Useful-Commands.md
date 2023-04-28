@@ -22,7 +22,6 @@
 
 # Code Formatting
 - `make fmt -j`
-- `make fmt_all -j`
 - `parallel ocamlformat -i ::: foo.ml bar.ml ...`
 
 # Analysis

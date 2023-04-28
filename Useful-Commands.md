@@ -21,9 +21,9 @@
 - Generate an OCaml modules documentation: `make doc -j`
 
 # Code Formatting
-- `parallel ocamlformat -i ::: foo.ml bar.ml ...`
 - `make fmt`
 - `make fmt_all`
+- `parallel ocamlformat -i ::: foo.ml bar.ml ...`
 
 # Analysis
 - Full analysis: `infer [run] ... -- ...`

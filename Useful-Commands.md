@@ -23,6 +23,7 @@
 # Code Formatting
 - `parallel ocamlformat -i ::: foo.ml bar.ml ...`
 - `make fmt`
+- `make fmt_all`
 
 # Analysis
 - Full analysis: `infer [run] ... -- ...`

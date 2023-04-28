@@ -10,7 +10,7 @@
 - Installation: `sudo make install -j BUILD_MODE=opt` and `sudo chown -R "$USER" .`
 
 # Dev setup
-- `make devsetup`
+- `make devsetup -j`
 
 # Tests
 - Tests: `make test -j NDKBUILD=no`
@@ -21,8 +21,8 @@
 - Generate an OCaml modules documentation (`opam install odoc [-y]`): `make doc -j`
 
 # Code Formatting
-- `make fmt`
-- `make fmt_all`
+- `make fmt -j`
+- `make fmt_all -j`
 - `parallel ocamlformat -i ::: foo.ml bar.ml ...`
 
 # Analysis

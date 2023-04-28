@@ -18,7 +18,7 @@
 
 # Documentation
 - Generate manuals: `make manuals -j`
-- Generate an OCaml modules documentation: `make doc -j`
+- Generate an OCaml modules documentation (`opam install odoc`): `make doc -j`
 
 # Code Formatting
 - `make fmt`

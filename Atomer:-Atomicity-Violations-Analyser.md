@@ -126,7 +126,7 @@ See `man infer` or `man infer-analyze`.
 - `--atomic-sets-functions-depth-limit int`
   * Specify the maximum depth in the hierarchy of function calls to which function calls will be considered during the `atomic-sets` checker analysis. A default value is `10`.
 - `--atomic-sets-ignore-single-atomic-calls`
-  * Specify whether function calls that appear just once in a critical section should be ignored in the `atomic-sets` checker. A default value is `false`.
+  * Specify whether function calls that appear just once in critical sections should be ignored in the `atomic-sets` checker. A default value is `false`.
 - `--atomic-sets-locked-functions-limit int`
   * Specify the maximum number of function calls that could appear in a critical section in the `atomic-sets` checker. Critical sections with more function names will be ignored. A default value is `20`.
 - `--atomic-sets-widen-limit int`

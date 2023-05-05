@@ -146,7 +146,7 @@ See `man infer` or `man infer-analyze`.
 - `--atomicity-violations-ignore-local-calls`
   * Specify whether function calls on local objects should be ignored in the `atomicity-violations` checker. A default value is `true`.
 - `--atomicity-violations-widen-limit int`
-  * Specify the maximum number of iterations in a widening operator in the `atomicity-violations` checker. A default value is `1000`.
+  * Specify the maximum number of iterations in a widening operator in the `atomicity-violations` checker. A default value is `10`.
 
 ### Output
 Atomer prints all detected atomicity violations to the standard output and to files `infer-out/report.txt`, `infer-out/report.json`.

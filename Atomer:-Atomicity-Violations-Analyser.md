@@ -130,7 +130,7 @@ See `man infer` or `man infer-analyze`.
 - `--atomic-sets-locked-functions-limit int`
   * Specify the maximum number of function calls that could appear in a critical section in the `atomic-sets` checker. Critical sections with more function calls will be ignored. A default value is `20`.
 - `--atomic-sets-widen-limit int`
-  * Specify the maximum number of iterations in a widening operator in the `atomic-sets` checker. Under-approximation after specified loop iterations. A default value is `5`.
+  * Specify the maximum number of iterations in a widening operator in the `atomic-sets` checker. A default value is `5`.
 - `--atomicity-allowed-classes path`
   * Specify a file with class names (one class name per a line; considered as a regexp if the line starts with `R` followed by a whitespace, an exact match otherwise) whose method calls should be allowed during the analysis of `atomic-sets` and `atomicity-violations` checkers. Other calls will be ignored.
 - `--atomicity-allowed-function-analyses path`
@@ -146,7 +146,7 @@ See `man infer` or `man infer-analyze`.
 - `--atomicity-violations-ignore-local-calls`
   * Specify whether function calls on local objects should be ignored in the `atomicity-violations` checker. A default value is `true`.
 - `--atomicity-violations-widen-limit int`
-  * Specify the maximum number of iterations in a widening operator in the `atomicity-violations` checker. Under-approximation after specified loop iterations. A default value is `1000`.
+  * Specify the maximum number of iterations in a widening operator in the `atomicity-violations` checker. A default value is `1000`.
 
 ### Output
 Atomer prints all detected atomicity violations to the standard output and to files `infer-out/report.txt`, `infer-out/report.json`.

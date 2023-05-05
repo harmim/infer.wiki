@@ -128,7 +128,7 @@ See `man infer` or `man infer-analyze`.
 - `--atomic-sets-ignore-single-atomic-calls`
   * Specify whether function calls that appear just once in critical sections should be ignored in the `atomic-sets` checker. A default value is `false`.
 - `--atomic-sets-locked-functions-limit int`
-  * Specify the maximum number of function calls that could appear in a critical section in the `atomic-sets` checker. Critical sections with more function names will be ignored. A default value is `20`.
+  * Specify the maximum number of function calls that could appear in a critical section in the `atomic-sets` checker. Critical sections with more function calls will be ignored. A default value is `20`.
 - `--atomic-sets-widen-limit int`
   * Specify the maximum number of iterations in a widening operator in the `atomic-sets` checker. Under-approximation after specified loop iterations. A default value is `5`.
 - `--atomicity-allowed-classes path`

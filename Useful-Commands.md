@@ -16,6 +16,9 @@
 - Tests: `make test -j NDKBUILD=no`
 - Atomer's tests: `./infer/tests/atomicity/atomer/run.sh`
 
+# ShellCheck
+- `shellcheck infer/tests/atomicity/atomer/run.sh`
+
 # Documentation
 - Generate manuals: `make manuals -j`
 - Generate an OCaml modules documentation (`opam install odoc [-y]`): `[NO_BROWSE_DOC=yes] make doc -j`

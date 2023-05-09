@@ -9,7 +9,7 @@
 # Installation
 - Installation: `sudo make install -j BUILD_MODE=opt` and `sudo chown -R "$USER" .`
 
-# Dev setup
+# Dev Setup
 - `make devsetup -j`
 
 # Tests

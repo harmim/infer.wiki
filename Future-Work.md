@@ -15,3 +15,5 @@ Možná budoucí práce (v náhodném pořadí):
 - Možná zkusit spustit analýzu na nějakých programech z [VeriFIT Repository of Test Cases for Concurrency Testing](http://www.fit.vutbr.cz/research/groups/verifit/benchmarks).
 
 - Zamyslet se nad tím, že když mám atomickou množinu `{f, g}` a potom někde uvidím neatomickou sekvenci `f h1 ... hn g`, tak tohle nedetekuji jako porušení. Co s tím? Tohle se dá částečně řešit tím, že pokud jsou ty funkce `h1 ... hn` nějaké banální funkce, tak je mohu ignorovat.
+
+- Zamyslet se nad použitím strojového učení pro vhodné nastavení parametrů analýzy. Tj. např. jaké funkce ignorovat a na jaké se zaměřit. Nebo se nějak strojově učit, které nahlášené porušení atomicity jsou reálné chyby. Ale na čem se učit?

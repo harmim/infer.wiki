@@ -21,3 +21,5 @@ Možná budoucí práce (v náhodném pořadí):
 - Nějakým způsobem uvažovat a pracovat s parametrickými kontrakty.
 
 - Uvažovat zamykání typu `try_lock`. Má to různé varianty v C, C++, Java.
+
+- Uvažovat nad tím, jak udělat to, aby se za chybu nepovažovalo pouze to, že se nějaké funkce nevolají atomicky, ale že nejsou proloženy nějakými jinými konkrétními funkcemi. Jak detekovat takové kontrakty staticky? Jak je ověřovat?

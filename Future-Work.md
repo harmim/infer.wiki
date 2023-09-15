@@ -9,3 +9,7 @@ Možná budoucí práce (v náhodném pořadí):
 - Udělat nějaké rozsáhlé experimenty s reálnými programy a zkusit najít reálné chyby. Vyladit analýzu tak, aby se našlo něco zajímavého. Např. vybrat pouze konkrétní funkce/třídy, které se budou uvažovat a ostatní ignorovat (přes parametry analýzy). Tipy na čem to zkusit: Apache Tomcat, Apache Cassandra, GNU Coreutils/Binutils, Mozilla, Chromium, FFmpeg, libGraphicsMagick, MariaDB, GCC, Thunderbird, PostgreSQL, Git.
 
 - Vymyslet nebo najít nějaké dobré praktické příklady pro kontrakty (něco jiného než práce s kolekcemi).
+
+- Udělat experimenty s programem Lottery z článku [ThreadSafe: Static Analysis for Java Concurrency](https://bentnib.org/threadsafe.html). Program obsahuje porušení atomicity - viz článek. Program se nachází v [tomto benchmarku](https://researcher.watson.ibm.com/researcher/view_person_subpage.php?id=5722). Podívat se i na ostatní programy z toho benchmarku.
+
+- Možná zkusit spustit analýzu na nějakých programech z [VeriFIT Repository of Test Cases for Concurrency Testing](http://www.fit.vutbr.cz/research/groups/verifit/benchmarks).

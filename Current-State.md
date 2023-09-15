@@ -11,3 +11,5 @@ zejména následující:
 - Přidána možnost uvažovat v atomických množinách pouze metody ze stejné třídy (pro C++ a Java). Specifikovat, které třidy to budou, lze přes parametr analýzy. Budou se pak uvažovat pouze kontrakty, kde budou volání všech těchto tříd.
 
 - Dělá se _ranking_ - počítá se, kolikrát se atomická množina vyskytuje. Pokud se vyskytuje jen jednou, tak se ignoruje. Tj. musí se vyskytovat alespoň dvakrát, aby se brala v potaz. Toto chování je možné zapínat/vypínat parametrem analýzy.
+
+- Ignorují se volání nad lokálními (nesdílenými) objekty, protože takové volání asi nemají vliv na porušení atomicity. Pokud se pracuje s objekty (C++ a Java), tak se jako první parametr bere objekt, nad kterým se daná metoda vola (např. `collection` v `collection.add(x)`). Pokud jde o C, tak tam se bere první parametr volání funkce (např. `collection` v `add(collection, x)`). Toto chování se zapíná parametrem, protože je to celkem hrubá heuristika.

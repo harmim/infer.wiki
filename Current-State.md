@@ -1,4 +1,5 @@
-Oproti mé diplomové práci (viz https://www.fit.vut.cz/study/thesis/24185) bylo navíc implementováno následující:
+Oproti mé diplomové práci (viz https://www.fit.vut.cz/study/thesis/24185) bylo navíc implementováno 
+zejména následující:
 
 - Wrappery nad zámky. Uvažují se 3 případy s nevyváženým zamykáním:
   1. Zámek je lokální proměnná - zámek se nepropaguje výše.

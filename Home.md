@@ -1,3 +1,6 @@
 - [Atomer: Atomicity Violations Analyser](https://github.com/harmim/infer/wiki/Atomer:-Atomicity-Violations-Analyser)
 - [Running Atomer in Docker](https://github.com/harmim/infer/wiki/Running-Atomer-in-Docker)
 - [Useful Commands](https://github.com/harmim/infer/wiki/Useful-Commands)
+- [Current State](https://github.com/harmim/infer/wiki/Current-State)
+- [Future Work](https://github.com/harmim/infer/wiki/Future-Work)
+- [Tests](https://github.com/harmim/infer/wiki/Tests)

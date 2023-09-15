@@ -5,4 +5,4 @@ Oproti mé diplomové práci (viz https://www.fit.vut.cz/study/thesis/24185) byl
   2. Zámek je globální proměnná - zámek se propaguje výše s daným názvem zámku.
   3. Zámek je parametr funkce - zámek se propaguje výše s pozicí parametru zámku (volající dané funkce si tam pak dosadí název zámku podle použitého argumentu).
 
-- ...
+- Přidána spousta nových testů pro ověřování správného fungování analýzy, překladu, instalace atd. Všechno se to spouští automaticky přes GitHub Actions.

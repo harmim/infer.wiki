@@ -17,3 +17,7 @@ Možná budoucí práce (v náhodném pořadí):
 - Zamyslet se nad tím, že když mám atomickou množinu `{f, g}` a potom někde uvidím neatomickou sekvenci `f h1 ... hn g`, tak tohle nedetekuji jako porušení. Co s tím? Tohle se dá částečně řešit tím, že pokud jsou ty funkce `h1 ... hn` nějaké banální funkce, tak je mohu ignorovat.
 
 - Zamyslet se nad použitím strojového učení pro vhodné nastavení parametrů analýzy. Tj. např. jaké funkce ignorovat a na jaké se zaměřit. Nebo se nějak strojově učit, které nahlášené porušení atomicity jsou reálné chyby. Ale na čem se učit?
+
+- Nějakým způsobem uvažovat a pracovat s parametrickými kontrakty.
+
+- Uvažovat zamykání typu `try_lock`. Má to různé varianty v C, C++, Java.

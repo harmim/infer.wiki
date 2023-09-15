@@ -13,3 +13,5 @@ Možná budoucí práce (v náhodném pořadí):
 - Udělat experimenty s programem Lottery z článku [ThreadSafe: Static Analysis for Java Concurrency](https://bentnib.org/threadsafe.html). Program obsahuje porušení atomicity - viz článek. Program se nachází v [tomto benchmarku](https://researcher.watson.ibm.com/researcher/view_person_subpage.php?id=5722). Podívat se i na ostatní programy z toho benchmarku.
 
 - Možná zkusit spustit analýzu na nějakých programech z [VeriFIT Repository of Test Cases for Concurrency Testing](http://www.fit.vutbr.cz/research/groups/verifit/benchmarks).
+
+- Zamyslet se nad tím, že když mám atomickou množinu `{f, g}` a potom někde uvidím neatomickou sekvenci `f h1 ... hn g`, tak tohle nedetekuji jako porušení. Co s tím? Tohle se dá částečně řešit tím, že pokud jsou ty funkce `h1 ... hn` nějaké banální funkce, tak je mohu ignorovat.

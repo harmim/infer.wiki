@@ -16,12 +16,12 @@ The images are based on Debian Linux. After running containers built from these 
 Using the commands below, these images can be build (other versions can be built by changing `vx.x.x`):
 ```bash
 curl -sL https://github.com/harmim/infer/archive/refs/tags/atomer-v2.0.0.tar.gz | tar -xz
-./infer-atomer-v2.0.0/docker/atomer-v2.0.0/run.sh # there is also run.bat for Windows
+cd infer-atomer-v2.0.0/docker/atomer-v2.0.0 && ./run.sh # there is also run.bat for Windows
 ```
 And these are the commands to build Atomer's `main`:
 ```bash
 curl -sL https://github.com/harmim/infer/archive/refs/heads/atomicity-sets.tar.gz | tar -xz
-./infer-atomicity-sets/docker/atomer-main/run.sh # there is also run.bat for Windows
+cd infer-atomicity-sets/docker/atomer-main && ./run.sh # there is also run.bat for Windows
 ```
 
 # Docker Images for Running Atomer's Binaries
@@ -35,5 +35,5 @@ These images are also based on Debian Linux. After running containers build from
 Using the commands below, these images can be build (other versions can be built by changing `vx.x.x`):
 ```bash
 curl -sL https://github.com/harmim/infer/archive/refs/tags/atomer-v2.0.0.tar.gz | tar -xz
-./infer-atomer-v2.0.0/docker/atomer-v2.0.0-bin/run.sh # there is also run.bat for Windows
+cd infer-atomer-v2.0.0/docker/atomer-v2.0.0-bin && ./run.sh # there is also run.bat for Windows
 ```
